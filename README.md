@@ -1,2 +1,37 @@
-# epl-data-analysis-sql
-Exploratory data analysis project of English Premier League match data results from 06-07 to 17-18 seasons.
+English Premier League Match Data Analysis
+
+This project explores trends and patterns over multiple seasons of English Premier League football.
+
+Tools Used
+- SQLite
+- PowerBi
+- Microsoft Word
+
+Dataset
+[Kaggle](https://www.kaggle.com/datasets/zaeemnalla/premier-league)
+
+Key Questions:
+1a. Is home advantage statistically significant in the Premier League?
+1b. Which teams benefit the most from home advantage?
+2a. Which teams demonstrate the strongest attacking performance?
+2b. Which teams demonstrate the strongest defensive performance?
+2c. Which teams demonstrate the strongest overall-performance?
+3a. Which teams are the most volatile in performance?
+3b. Which teams demonstrate the greatest consistency?
+4a. Has goal scoring increased over time?
+4b. Which seasons produced the highest average goals per game?
+
+Key Insights:
+Question 1a showed that home teams won a larger portion of matches than away teams, with 46.23% of wins at home. This supports the existence of home advantage.
+Question 1b showed that Everton, Manchester City, Manchester United and Arsenal benefited the most from the home advantage.
+Question 2a showed that Manchester United, Manchester City, Arsenal and Chelsea demonstrated the strongest attacking performance.
+Question 2b showed that Manchester United, Chelsea, Manchester City and Liverpool demonstrated the strongest defensive performance.
+Question 2c showed that Manchester United, Chelsea, Manchester City and Arsenal had the best overall performance.
+Question 3a showed that the most volatile teams were Aston Villa, Manchester City, Tottenham Hotspur and Southampton.
+Question 3b showed that Cardiff City, Brighton and Hove Albion, Derby County and Sheffield United displayed the greatest consistency.
+Question 4a showed that goal scoring overall has increased with some dips and a consistent period of 5 seasons.
+Question 4b showed that the seasons 11-12,16-17,10-11 and 12-13 had the highest number of goals per game.
+
+Files
+- English Premier League EXploratory Data Analysis Project.pdf
+- epl_powerbi.pbix
