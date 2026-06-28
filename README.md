@@ -18,6 +18,18 @@ Power BI was used to visualise the SQL query results through:
 - PowerBi
 - Microsoft Word
 
+## Skills Demonstrated
+- SQLite
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Aggregation
+- UNION ALL
+- Subqueries
+- Temporary Tables
+- Power BI Visualisation
+- Data Storytelling
+- Report Writing
+
 ## SQL Techniques
 - GROUP BY
 - UNION ALL
@@ -30,27 +42,27 @@ Power BI was used to visualise the SQL query results through:
 [Kaggle](https://www.kaggle.com/datasets/zaeemnalla/premier-league)
 
 ## Research Questions:
-1a. Is home advantage statistically significant in the Premier League?
-1b. Which teams benefit the most from home advantage?
-2a. Which teams demonstrate the strongest attacking performance?
-2b. Which teams demonstrate the strongest defensive performance?
-2c. Which teams demonstrate the strongest overall-performance?
-3a. Which teams are the most volatile in performance?
-3b. Which teams demonstrate the greatest consistency?
-4a. Has goal scoring increased over time?
-4b. Which seasons produced the highest average goals per game?
+- Is home advantage statistically significant in the Premier League?
+- Which teams benefited most from playing at home?
+- Which teams demonstrated the strongest attacking performance?
+- Which teams demonstrated the strongest defensive performance?
+- Which teams demonstrated the strongest overall performance?
+- Which teams showed the greatest match-to-match volatility?
+- Which teams demonstrated the greatest consistency?
+- Has goal scoring increased over time?
+- Which seasons produced the highest average goals per match?
 
 ## Key Findings:
-Question 1a showed that home teams won a larger portion of matches than away teams, with 46.23% of wins at home. This supports the existence of home advantage.
-Question 1b showed that Everton, Manchester City, Manchester United and Arsenal benefited the most from the home advantage.
-Question 2a showed that Manchester United, Manchester City, Arsenal and Chelsea demonstrated the strongest attacking performance.
-Question 2b showed that Manchester United, Chelsea, Manchester City and Liverpool demonstrated the strongest defensive performance.
-Question 2c showed that Manchester United, Chelsea, Manchester City and Arsenal had the best overall performance.
-Question 3a showed that the most volatile teams were Aston Villa, Manchester City, Tottenham Hotspur and Southampton.
-Question 3b showed that Cardiff City, Brighton and Hove Albion, Derby County and Sheffield United displayed the greatest consistency.
-Question 4a showed that goal scoring overall has increased with some dips and a consistent period of 5 seasons.
-Question 4b showed that the seasons 11-12,16-17,10-11 and 12-13 had the highest number of goals per game.
+- Home teams won 46.23% of all matches, supporting the existence of home advantage.
+- Everton, Manchester City, Manchester United and Arsenal benefited most from home advantage.
+- Manchester United, Manchester City, Arsenal and Chelsea recorded the highest average goals scored per match.
+- Manchester United, Chelsea, Manchester City and Liverpool conceded the fewest goals per match.
+- Manchester United, Chelsea, Manchester City and Arsenal achieved the strongest overall performance based on average goal difference.
+- Aston Villa, Manchester City, Tottenham Hotspur and Southampton displayed the highest match-to-match volatility.
+- Cardiff City, Brighton & Hove Albion, Derby County and Sheffield United demonstrated the greatest consistency.
+- Average goals per match generally increased over the period analysed, with a particularly consistent high-scoring period between 2009-10 and 2013-14.
+- The 2011-12 season recorded the highest average goals per match, closely followed by 2016-17, 2010-11 and 2012-13.
 
 ## Files
-- English Premier League EXploratory Data Analysis Project.pdf
+- English Premier League Exploratory Data Analysis Project.pdf
 - epl_powerbi.pbix
