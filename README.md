@@ -1,4 +1,5 @@
-English Premier League Match Data Analysis
+## Overview
+Premier League Match Data Analysis
 
 This project explores trends and patterns over multiple seasons of English Premier League football.
 <img width="797" height="589" alt="image" src="https://github.com/user-attachments/assets/e7f9bc7b-23d1-4cb5-9de9-b066abd4ad7c" />
@@ -6,15 +7,15 @@ This project explores trends and patterns over multiple seasons of English Premi
 <img width="940" height="606" alt="image" src="https://github.com/user-attachments/assets/ee27863a-ee06-4afa-b5b8-62ec4b39bf8a" />
 
 
-Tools Used
+## Tools Used
 - SQLite
 - PowerBi
 - Microsoft Word
 
-Dataset
+## Dataset
 [Kaggle](https://www.kaggle.com/datasets/zaeemnalla/premier-league)
 
-Key Questions:
+## Research Questions:
 1a. Is home advantage statistically significant in the Premier League?
 1b. Which teams benefit the most from home advantage?
 2a. Which teams demonstrate the strongest attacking performance?
@@ -25,7 +26,7 @@ Key Questions:
 4a. Has goal scoring increased over time?
 4b. Which seasons produced the highest average goals per game?
 
-Key Insights:
+## Key Findings:
 Question 1a showed that home teams won a larger portion of matches than away teams, with 46.23% of wins at home. This supports the existence of home advantage.
 Question 1b showed that Everton, Manchester City, Manchester United and Arsenal benefited the most from the home advantage.
 Question 2a showed that Manchester United, Manchester City, Arsenal and Chelsea demonstrated the strongest attacking performance.
@@ -36,6 +37,6 @@ Question 3b showed that Cardiff City, Brighton and Hove Albion, Derby County and
 Question 4a showed that goal scoring overall has increased with some dips and a consistent period of 5 seasons.
 Question 4b showed that the seasons 11-12,16-17,10-11 and 12-13 had the highest number of goals per game.
 
-Files
+## Files
 - English Premier League EXploratory Data Analysis Project.pdf
 - epl_powerbi.pbix
