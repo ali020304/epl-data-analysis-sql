@@ -1,6 +1,10 @@
 English Premier League Match Data Analysis
 
 This project explores trends and patterns over multiple seasons of English Premier League football.
+<img width="797" height="589" alt="image" src="https://github.com/user-attachments/assets/e7f9bc7b-23d1-4cb5-9de9-b066abd4ad7c" />
+<img width="945" height="750" alt="image" src="https://github.com/user-attachments/assets/558fa4b5-6031-4830-90fe-120b170dc590" />
+<img width="940" height="606" alt="image" src="https://github.com/user-attachments/assets/ee27863a-ee06-4afa-b5b8-62ec4b39bf8a" />
+
 
 Tools Used
 - SQLite
